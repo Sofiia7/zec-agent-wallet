@@ -2,7 +2,7 @@
 
 A local Zcash wallet that lets an AI agent pay owner-approved bills in shielded ZEC over the Model Context Protocol (MCP), without handing the model your keys, addresses or the messages your counterparties write. Working name.
 
-**Status:** early development for ZECATHON (October 2026), tested on testnet and with one small mainnet payment. Not ready for real funds.
+**Status:** v0.1.2, built for ZECATHON (October 2026). Tested end to end on testnet and with one small mainnet payment made by a Claude agent. Not ready for real funds: the code has had no external security audit and has only been used with small mainnet amounts. Not built yet: the autopilot limit and paying in other coins through NEAR Intents (see [Next](#next-not-built-yet)). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What works today
 
